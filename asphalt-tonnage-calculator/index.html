@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asphalt Tonnage Calculator: Tonnes Needed and Real Thickness</title>
+<meta name="description" content="Tonnes of asphalt for an area, and the average thickness that you really laid, from the delivery tickets. Metric and US units. Free.">
+<link rel="canonical" href="https://almeco-llp.github.io/construction-calculators/asphalt-tonnage-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Asphalt Tonnage Calculator: Tonnes Needed and Real Thickness">
+<meta property="og:description" content="Tonnes of asphalt for an area, and the average thickness that you really laid, from the delivery tickets. Metric and US units. Free.">
+<meta property="og:url" content="https://almeco-llp.github.io/construction-calculators/asphalt-tonnage-calculator/">
+<meta property="og:image" content="https://almeco-llp.github.io/construction-calculators/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#075E62">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="preload" href="../assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Asphalt tonnage and thickness calculator", "url": "https://almeco-llp.github.io/construction-calculators/asphalt-tonnage-calculator/", "description": "Tonnes of asphalt for an area, and the average thickness that you really laid, from the delivery tickets. Metric and US units. Free.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "ALMECO LLP", "url": "https://almeco.kz"}}</script>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="../">ALMECO calculators</a><nav><a href="https://github.com/almeco-llp/construction-calculators">Source code</a></nav></div></header>
+<main class="w">
+<h1>Asphalt tonnage and thickness calculator</h1>
+<p class="lead">Type the area and the design thickness. Add the tonnes from the tickets to see what was really laid.</p>
+<div class="tool"><form data-calc="asphalt" novalidate><fieldset class="units"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked> Metric</label><label><input type="radio" name="units" value="us"> US</label></fieldset><div class="f"><label for="L">Length</label><div class="i"><input id="L" name="L" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f"><label for="W">Width</label><div class="i"><input id="W" name="W" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f"><label for="th">Design thickness after rolling</label><div class="i"><input id="th" name="th" inputmode="decimal" autocomplete="off"><span class="u" data-m="mm" data-u="in">mm</span></div></div><div class="f"><label for="dens">Weight of the rolled mix</label><div class="i"><input id="dens" name="dens" inputmode="decimal" autocomplete="off"><span class="u" data-m="t/m³" data-u="lb/ft³">t/m³</span></div></div><div class="f"><label for="used">Mix from the delivery tickets</label><div class="i"><input id="used" name="used" inputmode="decimal" autocomplete="off"><span class="u" data-m="t" data-u="tons">t</span></div></div></form><div class="res"><div id="out" aria-live="polite"></div><div id="pic"></div><button type="button" id="copy">Copy a link to this result</button></div></div>
+<noscript><p class="warn">The calculator needs JavaScript. The formula is below.</p></noscript>
+<div class="text"><h2>How it is calculated</h2>
+<p class="formula">Tonnes = length × width × thickness × density</p>
+<p>The second result turns the formula round: the tonnes from the tickets, divided by the area and the density, give the average thickness.</p>
+<h2>Example</h2>
+<p>A road is 500 × 7 m. The layer is 50 mm and the density is 2.4 t/m³, so it needs 420 t. The tickets show 385 t. The average thickness is 45.8 mm, and 4.2 mm is missing on the whole road.</p>
+<h2>Do this check on the same day</h2>
+<p>Add up the tickets after each section, while the paver is still on site. A week later the only choice is to cut cores and argue.</p>
+<h2>What it does not tell you</h2>
+<p>This is an average. The base can be uneven, so one place can be thick and another thin. Cores and level checks show the thickness in a point. Take the density from your mix design, not from this page.</p></div>
+<section class="more"><h2 style="margin-top:0">Other calculators</h2><ul><li><a href="../excavation-truck-calculator/">Excavation and truck calculator</a></li><li><a href="../rebar-weight-calculator/">Rebar weight calculator</a></li><li><a href="../concrete-order-calculator/">Concrete order calculator</a></li><li><a href="../dew-point-calculator/">Dew point calculator for painting and coating</a></li><li><a href="../discount-profit-calculator/">Discount and profit calculator for contractors</a></li></ul>
+<h3>The same work in Excel</h3><ul><li><a href="https://almeco.gumroad.com/l/dbngc">Asphalt paving inspection and test plan</a></li><li><a href="https://almeco.gumroad.com/l/ctkhrc">Civil Engineering Calculations in Excel: 20 sheets</a></li></ul></section>
+<script type="application/json" id="defs">{"fields": [["L", 500, 1000], ["W", 7, 24], ["th", 50, 2], ["dens", 2.4, 148], ["used", 385, 270]]}</script>
+</main>
+<footer><div class="w"><p>Made by ALMECO LLP, a civil engineering company in Almaty. Free to use and to change under the MIT licence. We collect no data and set no cookies. GitHub hosts the pages and has its own privacy rules. Found a mistake? Write to <a href="mailto:info@almeco.kz">info@almeco.kz</a>.</p><p>The result supports your own check. It does not replace the design, the standard or the decision of the engineer on site.</p></div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>

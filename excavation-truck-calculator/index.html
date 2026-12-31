@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excavation Truck Calculator: Loose Soil, Trips and Weight</title>
+<meta name="description" content="How many trucks to take the soil away? Pit with slopes, backfill, swell and weight limit. Metric and US units. Free, no sign-up.">
+<link rel="canonical" href="https://almeco-llp.github.io/construction-calculators/excavation-truck-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Excavation Truck Calculator: Loose Soil, Trips and Weight">
+<meta property="og:description" content="How many trucks to take the soil away? Pit with slopes, backfill, swell and weight limit. Metric and US units. Free, no sign-up.">
+<meta property="og:url" content="https://almeco-llp.github.io/construction-calculators/excavation-truck-calculator/">
+<meta property="og:image" content="https://almeco-llp.github.io/construction-calculators/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#075E62">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="preload" href="../assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Excavation and truck calculator", "url": "https://almeco-llp.github.io/construction-calculators/excavation-truck-calculator/", "description": "How many trucks to take the soil away? Pit with slopes, backfill, swell and weight limit. Metric and US units. Free, no sign-up.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "ALMECO LLP", "url": "https://almeco.kz"}}</script>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="../">ALMECO calculators</a><nav><a href="https://github.com/almeco-llp/construction-calculators">Source code</a></nav></div></header>
+<main class="w">
+<h1>Excavation and truck calculator</h1>
+<p class="lead">Type the size of the pit. You get the soil in the ground, the loose soil and the number of truck trips.</p>
+<div class="tool"><form data-calc="pit" novalidate><fieldset class="units"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked> Metric</label><label><input type="radio" name="units" value="us"> US</label></fieldset><div class="f"><label for="L">Length at the bottom</label><div class="i"><input id="L" name="L" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f"><label for="W">Width at the bottom</label><div class="i"><input id="W" name="W" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f"><label for="D">Depth</label><div class="i"><input id="D" name="D" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f"><label for="s">Slope: horizontal for 1 vertical</label><div class="i"><input id="s" name="s" inputmode="decimal" autocomplete="off"><span class="u" data-m=" " data-u=" "> </span></div></div><div class="f"><label for="keep">Soil that stays for backfill</label><div class="i"><input id="keep" name="keep" inputmode="decimal" autocomplete="off"><span class="u" data-m="m³" data-u="yd³">m³</span></div></div><div class="f"><label for="swell">Swell when dug</label><div class="i"><input id="swell" name="swell" inputmode="decimal" autocomplete="off"><span class="u" data-m="%" data-u="%">%</span></div></div><div class="f"><label for="truck">Truck body</label><div class="i"><input id="truck" name="truck" inputmode="decimal" autocomplete="off"><span class="u" data-m="m³" data-u="yd³">m³</span></div></div><div class="f"><label for="load">Truck load limit</label><div class="i"><input id="load" name="load" inputmode="decimal" autocomplete="off"><span class="u" data-m="t" data-u="tons">t</span></div></div><div class="f"><label for="dens">Soil weight in the ground</label><div class="i"><input id="dens" name="dens" inputmode="decimal" autocomplete="off"><span class="u" data-m="t/m³" data-u="lb/yd³">t/m³</span></div></div></form><div class="res"><div id="out" aria-live="polite"></div><div id="pic"></div><button type="button" id="copy">Copy a link to this result</button></div></div>
+<noscript><p class="warn">The calculator needs JavaScript. The formula is below.</p></noscript>
+<div class="text"><h2>How it is calculated</h2>
+<p>A pit with slopes is not a box. The calculator takes three areas: the bottom, the middle and the top.</p>
+<p class="formula">Volume = depth ÷ 6 × (bottom area + 4 × middle area + top area)</p>
+<p>Then it takes away the soil that you keep for backfill, and adds the swell. Trucks carry loose soil, so the trips use the loose volume.</p>
+<p>The calculator counts the trips twice: once by the volume of the body and once by the weight limit. The larger number is the answer.</p>
+<h2>Example</h2>
+<p>A basement is 24 × 14 m at the bottom and 2.8 m deep, with a slope of 0.5. The pit holds 1,097 m³. After 536 m³ of backfill, 561 m³ leaves the site. With 25% swell this is 701 m³ of loose soil, or 59 trips of 12 m³.</p>
+<p>If you forget the slopes and the swell, you get 34 trips. That is 25 trips too few.</p>
+<h2>Starting values for swell</h2><div class="scroll"><table class="ref"><thead><tr><th scope="col">Soil</th><th scope="col">Swell</th></tr></thead><tbody><tr><td>Sand and gravel</td><td>10 to 15%</td></tr><tr><td>Loam</td><td>20 to 25%</td></tr><tr><td>Clay</td><td>30 to 40%</td></tr><tr><td>Broken rock</td><td>50 to 60%</td></tr></tbody></table></div>
+<p>Real soil can differ. Count the trucks of the first day and correct the number.</p>
+<h2>What it does not tell you</h2>
+<p>The slope here is only a number for the volume. The safe slope, or the need for shoring, must come from the design and from your safety rules.</p></div>
+<section class="more"><h2 style="margin-top:0">Other calculators</h2><ul><li><a href="../rebar-weight-calculator/">Rebar weight calculator</a></li><li><a href="../concrete-order-calculator/">Concrete order calculator</a></li><li><a href="../dew-point-calculator/">Dew point calculator for painting and coating</a></li><li><a href="../discount-profit-calculator/">Discount and profit calculator for contractors</a></li><li><a href="../asphalt-tonnage-calculator/">Asphalt tonnage and thickness calculator</a></li></ul>
+<h3>The same work in Excel</h3><ul><li><a href="https://almeco.gumroad.com/l/ctkhrc">Civil Engineering Calculations in Excel: 20 sheets</a></li><li><a href="https://almeco.gumroad.com/l/lmotsl">Free construction estimate in Excel</a></li></ul></section>
+<script type="application/json" id="defs">{"fields": [["L", 24, 80], ["W", 14, 46], ["D", 2.8, 9], ["s", 0.5, 0.5], ["keep", 536, 700], ["swell", 25, 25], ["truck", 12, 14], ["load", 20, 18], ["dens", 1.8, 3000]]}</script>
+</main>
+<footer><div class="w"><p>Made by ALMECO LLP, a civil engineering company in Almaty. Free to use and to change under the MIT licence. We collect no data and set no cookies. GitHub hosts the pages and has its own privacy rules. Found a mistake? Write to <a href="mailto:info@almeco.kz">info@almeco.kz</a>.</p><p>The result supports your own check. It does not replace the design, the standard or the decision of the engineer on site.</p></div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>

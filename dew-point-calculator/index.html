@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dew Point Calculator for Painting, Coating and Waterproofing</title>
+<meta name="description" content="Can you paint or coat now? Air temperature, humidity and surface temperature give the dew point and a clear answer. °C and °F. Free.">
+<link rel="canonical" href="https://almeco-llp.github.io/construction-calculators/dew-point-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dew Point Calculator for Painting, Coating and Waterproofing">
+<meta property="og:description" content="Can you paint or coat now? Air temperature, humidity and surface temperature give the dew point and a clear answer. °C and °F. Free.">
+<meta property="og:url" content="https://almeco-llp.github.io/construction-calculators/dew-point-calculator/">
+<meta property="og:image" content="https://almeco-llp.github.io/construction-calculators/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#075E62">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="preload" href="../assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Dew point calculator for painting and coating", "url": "https://almeco-llp.github.io/construction-calculators/dew-point-calculator/", "description": "Can you paint or coat now? Air temperature, humidity and surface temperature give the dew point and a clear answer. \u00b0C and \u00b0F. Free.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "ALMECO LLP", "url": "https://almeco.kz"}}</script>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="../">ALMECO calculators</a><nav><a href="https://github.com/almeco-llp/construction-calculators">Source code</a></nav></div></header>
+<main class="w">
+<h1>Dew point calculator for painting and coating</h1>
+<p class="lead">Type three measurements. The calculator compares the surface with the dew point.</p>
+<div class="tool"><form data-calc="dew" novalidate><fieldset class="units"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked> Metric</label><label><input type="radio" name="units" value="us"> US</label></fieldset><div class="f"><label for="t">Air temperature</label><div class="i"><input id="t" name="t" inputmode="decimal" autocomplete="off"><span class="u" data-m="°C" data-u="°F">°C</span></div></div><div class="f"><label for="rh">Relative humidity</label><div class="i"><input id="rh" name="rh" inputmode="decimal" autocomplete="off"><span class="u" data-m="%" data-u="%">%</span></div></div><div class="f"><label for="surf">Surface temperature</label><div class="i"><input id="surf" name="surf" inputmode="decimal" autocomplete="off"><span class="u" data-m="°C" data-u="°F">°C</span></div></div><div class="f"><label for="lim">Surface must be above the dew point by</label><div class="i"><input id="lim" name="lim" inputmode="decimal" autocomplete="off"><span class="u" data-m="°C" data-u="°F">°C</span></div></div></form><div class="res"><div id="out" aria-live="polite"></div><div id="pic"></div><button type="button" id="copy">Copy a link to this result</button></div></div>
+<noscript><p class="warn">The calculator needs JavaScript. The formula is below.</p></noscript>
+<div class="text"><h2>How it is calculated</h2>
+<p>The dew point is the temperature at which water starts to form on a surface. The calculator uses the Magnus formula with the constants 17.62 and 243.12 °C. In normal weather the result is close to a wet and dry bulb table.</p>
+<h2>Example</h2>
+<p>Air 18 °C and humidity 78% give a dew point of 14.1 °C. Steel in the shade is 15.5 °C. The reserve is only 1.4 °C, so the work waits. The weather looks dry, and this is why people make the mistake.</p>
+<h2>The limit</h2>
+<p>Many product data sheets for paint and membranes ask for at least 3 °C (5 °F) above the dew point. Use the number from your own data sheet. If it asks for more, type more.</p>
+<h2>Where to measure</h2>
+<ul><li>The coldest part of the surface: the shaded side, thick steel, the bottom of a tank.</li><li>The air next to the work, not at the site office.</li><li>Before each layer, and again when the weather changes.</li></ul>
+<h2>What it does not tell you</h2>
+<p>Dry steel or concrete on the surface can still hold salts or moisture inside. Those need their own tests.</p></div>
+<section class="more"><h2 style="margin-top:0">Other calculators</h2><ul><li><a href="../excavation-truck-calculator/">Excavation and truck calculator</a></li><li><a href="../rebar-weight-calculator/">Rebar weight calculator</a></li><li><a href="../concrete-order-calculator/">Concrete order calculator</a></li><li><a href="../discount-profit-calculator/">Discount and profit calculator for contractors</a></li><li><a href="../asphalt-tonnage-calculator/">Asphalt tonnage and thickness calculator</a></li></ul>
+<h3>The same work in Excel</h3><ul><li><a href="https://almeco.gumroad.com/l/uugxl">Waterproofing inspection and test plan</a></li><li><a href="https://almeco.gumroad.com/l/qinrhs">Free inspection and test plan with an example</a></li></ul></section>
+<script type="application/json" id="defs">{"fields": [["t", 18, 65], ["rh", 78, 78], ["surf", 15.5, 60], ["lim", 3, 5]]}</script>
+</main>
+<footer><div class="w"><p>Made by ALMECO LLP, a civil engineering company in Almaty. Free to use and to change under the MIT licence. We collect no data and set no cookies. GitHub hosts the pages and has its own privacy rules. Found a mistake? Write to <a href="mailto:info@almeco.kz">info@almeco.kz</a>.</p><p>The result supports your own check. It does not replace the design, the standard or the decision of the engineer on site.</p></div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>

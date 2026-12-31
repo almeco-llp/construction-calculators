@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Order Calculator: Volume, Trucks and Last Load</title>
+<meta name="description" content="Concrete volume with waste, number of mixer trucks, the last load and the time between the first and last truck. Metric and US units. Free.">
+<link rel="canonical" href="https://almeco-llp.github.io/construction-calculators/concrete-order-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Concrete Order Calculator: Volume, Trucks and Last Load">
+<meta property="og:description" content="Concrete volume with waste, number of mixer trucks, the last load and the time between the first and last truck. Metric and US units. Free.">
+<meta property="og:url" content="https://almeco-llp.github.io/construction-calculators/concrete-order-calculator/">
+<meta property="og:image" content="https://almeco-llp.github.io/construction-calculators/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#075E62">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="preload" href="../assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Concrete order calculator", "url": "https://almeco-llp.github.io/construction-calculators/concrete-order-calculator/", "description": "Concrete volume with waste, number of mixer trucks, the last load and the time between the first and last truck. Metric and US units. Free.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "ALMECO LLP", "url": "https://almeco.kz"}}</script>
+</head>
+<body>
+<header><div class="w"><a class="brand" href="../">ALMECO calculators</a><nav><a href="https://github.com/almeco-llp/construction-calculators">Source code</a></nav></div></header>
+<main class="w">
+<h1>Concrete order calculator</h1>
+<p class="lead">Type the size of the pour. You get the order, the trucks and the load of the last one.</p>
+<div class="tool"><form data-calc="concrete" novalidate><fieldset class="units"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked> Metric</label><label><input type="radio" name="units" value="us"> US</label></fieldset><div class="f"><label for="shape">Shape</label><div class="i"><select id="shape" name="shape"><option value="box">Slab, footing or wall</option><option value="col">Round column</option></select></div></div><div class="f"><label for="L" id=lL>Length</label><div class="i"><input id="L" name="L" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f" id="fw"><label for="W">Width</label><div class="i"><input id="W" name="W" inputmode="decimal" autocomplete="off"><span class="u" data-m="m" data-u="ft">m</span></div></div><div class="f"><label for="H" id=lH>Thickness or height</label><div class="i"><input id="H" name="H" inputmode="decimal" autocomplete="off"><span class="u" id="uH">mm</span></div></div><div class="f"><label for="n">How many the same</label><div class="i"><input id="n" name="n" inputmode="decimal" autocomplete="off"><span class="u" data-m=" " data-u=" "> </span></div></div><div class="f"><label for="waste">Extra for waste and uneven ground</label><div class="i"><input id="waste" name="waste" inputmode="decimal" autocomplete="off"><span class="u" data-m="%" data-u="%">%</span></div></div><div class="f"><label for="truck">Mixer truck</label><div class="i"><input id="truck" name="truck" inputmode="decimal" autocomplete="off"><span class="u" data-m="m³" data-u="yd³">m³</span></div></div><div class="f"><label for="gap">Time between trucks</label><div class="i"><input id="gap" name="gap" inputmode="decimal" autocomplete="off"><span class="u" data-m="min" data-u="min">min</span></div></div></form><div class="res"><div id="out" aria-live="polite"></div><div id="pic"></div><button type="button" id="copy">Copy a link to this result</button></div></div>
+<noscript><p class="warn">The calculator needs JavaScript. The formula is below.</p></noscript>
+<div class="text"><h2>How it is calculated</h2>
+<p class="formula">Order = length × width × thickness × (1 + extra), rounded up to 0.5</p>
+<p>The rounding is up, because concrete that is missing at the end of a pour costs more than the half cubic metre that is left.</p>
+<h2>Example</h2>
+<p>A slab is 24 × 12 m and 150 mm thick. The net volume is 43.2 m³. With 5% extra it is 45.36 m³, so the order is 45.5 m³: five trucks of 8 m³ and one of 5.5 m³.</p>
+<h2>The thickness is the weak point</h2>
+<p>On this slab, 10 mm more thickness is 2.9 m³ more concrete. That is above the whole 5%. Measure the level of the base in a grid of points before you order.</p>
+<h2>What it does not tell you</h2>
+<p>The time between trucks is only arithmetic. The plant, the road, the pump and the crew set the real speed. Order the last truck when the last bay is measured.</p></div>
+<section class="more"><h2 style="margin-top:0">Other calculators</h2><ul><li><a href="../excavation-truck-calculator/">Excavation and truck calculator</a></li><li><a href="../rebar-weight-calculator/">Rebar weight calculator</a></li><li><a href="../dew-point-calculator/">Dew point calculator for painting and coating</a></li><li><a href="../discount-profit-calculator/">Discount and profit calculator for contractors</a></li><li><a href="../asphalt-tonnage-calculator/">Asphalt tonnage and thickness calculator</a></li></ul>
+<h3>The same work in Excel</h3><ul><li><a href="https://almeco.gumroad.com/l/fcofcw">Free concrete, rebar and excavation calculator in Excel</a></li><li><a href="https://almeco.gumroad.com/l/ruxylx">Concrete inspection and test plan</a></li></ul></section>
+<script type="application/json" id="defs">{"fields": [["L", 24, 80], ["W", 12, 40], ["H", 150, 6], ["n", 1, 1], ["waste", 5, 5], ["truck", 8, 10], ["gap", 20, 20]]}</script>
+</main>
+<footer><div class="w"><p>Made by ALMECO LLP, a civil engineering company in Almaty. Free to use and to change under the MIT licence. We collect no data and set no cookies. GitHub hosts the pages and has its own privacy rules. Found a mistake? Write to <a href="mailto:info@almeco.kz">info@almeco.kz</a>.</p><p>The result supports your own check. It does not replace the design, the standard or the decision of the engineer on site.</p></div></footer>
+<script src="../assets/calc.js"></script>
+</body>
+</html>
